@@ -1,7 +1,7 @@
 ```bash
+cd C:\Users\kmaxc\Downloads\trade-price-github\trade-price
 python -m pip install -r requirements.txt
-python solve.py data --out run
-python -m unittest discover -s tests -v
+python solve.py . --out run
 ```
 До отправки теста обучал на трейне, проверял на валидации. После посчитал csv для теста на получившейся модели, чтобы модель видела эти данные впервые. 
 Контроль качества на тесте: Macro-F1 = 0.92698 (Goods 0.953, Realty 0.952, Services 0.857, Transport 0.946).
